@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 #   🎙️ MyVoice (Linux Edition) — One-Click Universal Installer
-#   Authored & Rebuilt for Linux by @nff747 (https://github.com/nff747)
+#   Authored & Rebuilt for Linux by @n1khy (https://github.com/n1khy)
 # ==============================================================================
 set -e
 
@@ -22,7 +22,7 @@ echo " | |\/| | | | |  \ \/ / _ \| |/ __/ _ \\"
 echo " | |  | | |_| |   \  / (_) | | (_|  __/"
 echo " |_|  |_|\__, |    \/ \___/|_|\___\___|"
 echo "          __/ |    [ Linux Edition ]   "
-echo "         |___/     Built by @nff747    "
+echo "         |___/     Built by @n1khy    "
 echo -e "${NC}"
 echo -e "${PURPLE}=======================================================${NC}"
 echo -e "${BOLD}🚀 Fast, Zero-Shot AI Voice Generator, Cloner & Auto-Reply${NC}"
@@ -35,7 +35,7 @@ else
     INSTALL_DIR="$HOME/myvoice-linux"
     if [ ! -d "$INSTALL_DIR" ]; then
         echo -e "${CYAN}📥 Cloning repository to ${BOLD}$INSTALL_DIR${NC}..."
-        git clone https://github.com/nff747/myvoice-linux.git "$INSTALL_DIR"
+        git clone https://github.com/n1khy/myvoice-linux.git "$INSTALL_DIR"
     fi
     cd "$INSTALL_DIR"
 fi
@@ -109,4 +109,4 @@ echo -e "   1. Type ${CYAN}${BOLD}myvoice${NC} anywhere in your terminal"
 echo -e "   2. Or search for ${CYAN}${BOLD}MyVoice TTS${NC} in your desktop applications\n"
 echo -e "🎧 ${BOLD}Discord Setup:${NC}"
 echo -e "   - In Discord Settings → Voice & Video → Microphone, choose: ${PURPLE}${BOLD}MyVoice_Virtual_Microphone${NC}\n"
-echo -e "⭐ GitHub: ${CYAN}https://github.com/nff747/myvoice-linux${NC}\n"
+echo -e "⭐ GitHub: ${CYAN}https://github.com/n1khy/myvoice-linux${NC}\n"

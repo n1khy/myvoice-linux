@@ -1,7 +1,7 @@
 <div align="center">
   <h1>🎙️ MyVoice (Linux Edition)</h1>
   <p><strong>Open-Source, Low-Latency AI Voice Generator, Voice Cloner & Auto-Reply Call Assistant.</strong></p>
-  <p><em>Originally forked and completely overhauled for Linux & CUDA by <a href="https://github.com/nff747">@nff747</a></em></p>
+  <p><em>Originally forked and completely overhauled for Linux & CUDA by <a href="https://github.com/n1khy">@n1khy</a></em></p>
 
   [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
   [![Platform: Linux](https://img.shields.io/badge/Platform-Linux%20(Arch%20%2F%20Ubuntu%20%2F%20Fedora)-success)](#)
@@ -16,11 +16,11 @@
 
 [![Lunar Paradox](https://img.shields.io/badge/Organization-Lunar_Paradox-0a0e1a?style=for-the-badge&logo=probot&logoColor=d7b886)](https://lunarparadox.com)
 
-This repository is an **open-source, Linux-first reimagining** of MyVoice. While built on the foundation of the original concept, the codebase has undergone a **massive architectural rework** by [@nff747](https://github.com/nff747) to eliminate Windows-specific bottlenecks, introduce native PipeWire virtual routing, accelerate inference on NVIDIA GPUs, and add an autonomous **AI Auto-Reply Mode** for live calls and Discord VC.
+This repository is an **open-source, Linux-first reimagining** of MyVoice. While built on the foundation of the original concept, the codebase has undergone a **massive architectural rework** by [@n1khy](https://github.com/n1khy) to eliminate Windows-specific bottlenecks, introduce native PipeWire virtual routing, accelerate inference on NVIDIA GPUs, and add an autonomous **AI Auto-Reply Mode** for live calls and Discord VC.
 
 ---
 
-## 🚀 Major Upgrades in this Linux Edition (by @nff747)
+## 🚀 Major Upgrades in this Linux Edition (by @n1khy)
 
 ### 1. 🤖 Autonomous AI Auto-Reply Mode (Discord & Calls)
 - **Live Voice Activity Detection (VAD)**: Listens to incoming caller speech with rolling pre-buffers to never clip words.
@@ -54,7 +54,7 @@ This repository is an **open-source, Linux-first reimagining** of MyVoice. While
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/nff747/myvoice-linux.git
+git clone https://github.com/n1khy/myvoice-linux.git
 cd myvoice-linux
 
 # 2. Run the one-click installer
@@ -93,10 +93,10 @@ Contributions from the open-source community are welcome!
 
 This project is licensed under the **[Apache-2.0 License](LICENSE)** — free and open for everyone to use, modify, and distribute.
 
-- **Linux Port, AI Auto-Reply & Major Enhancements**: [@nff747](https://github.com/nff747)
+- **Linux Port, AI Auto-Reply & Major Enhancements**: [@n1khy](https://github.com/n1khy)
 - **Original GUI Foundation**: Original MyVoice Team
 - **Foundational Models**: Qwen3-TTS by Alibaba Qwen Team & OpenAI Whisper
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*
